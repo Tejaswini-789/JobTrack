@@ -53,6 +53,26 @@ Screenshots of the dashboard and application forms can be added here.
 ![Screenshot 3](screenshots/Screenshot%20from%202026-12-22%2011-20-21.png)
 ## AI Development Experience
 Document the AI tools used, tasks performed, and results independently verified.
+## Code0 AI Development Experience
+
+I used the Code0 VS Code extension to understand and review my JobTrack MERN application.
+
+### Activity 1: Project Architecture Review
+- Used Code0 to analyze the overall project structure and understand how the React frontend communicates with the Express backend and MongoDB database.
+- Independently verified the frontend and backend file structure and API route definitions.
+- Outcome: Gained a clearer understanding of the application's architecture and data flow.
+
+### Activity 2: Frontend Code Review
+- Used Code0 to review React state management, useEffect, API calls, search, filtering, add/edit forms, delete functionality, and dashboard statistics.
+- Independently checked the application interface and its job management features.
+- Outcome: Identified possible improvements in validation, API configuration, and data fetching.
+
+### Activity 3: Backend Code Review
+- Used Code0 to review the Express server, MongoDB connection, Mongoose schema, and GET, POST, PUT, and DELETE APIs.
+- Independently checked the backend source code and API route definitions.
+- Outcome: Identified improvements related to input validation, CORS configuration, error handling, and security.
+
+Code0 was used for code understanding and review. I evaluated its suggestions and did not apply unverified changes.
 
 ## Future Enhancements
 - User authentication
