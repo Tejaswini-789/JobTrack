@@ -46,7 +46,11 @@ Manually verified adding, editing, deleting, viewing applications, dashboard sta
 
 ## Screenshots
 Screenshots of the dashboard and application forms can be added here.
+![Screenshot 1](screenshots/Screenshot%20from%202026-12-22%2011-20-11.png)
 
+![Screenshot 2](screenshots/Screenshot%20from%202026-12-22%2011-20-16.png)
+
+![Screenshot 3](screenshots/Screenshot%20from%202026-12-22%2011-20-21.png)
 ## AI Development Experience
 Document the AI tools used, tasks performed, and results independently verified.
 
